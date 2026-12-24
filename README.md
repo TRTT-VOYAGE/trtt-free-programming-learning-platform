@@ -1,4 +1,4 @@
-# trtt-free-programming-learning-platform
+# TRTT Free Programming Learning Platform
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
